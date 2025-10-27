@@ -1,0 +1,18 @@
+# This file goes at: dagster_demo/workspace.yaml
+load_from:
+  # --- PRODUCTION CODE LOCATION ---
+  - python_module:
+      # This points to the Python package 'prod_pipeline.prod_pipeline'
+      module_name: "prod_pipeline.prod_pipeline"
+      
+      # This is the name that will show up in the UI
+      location_name: "production"
+
+  # --- STAGING CODE LOCATION ---
+  - python_module:
+      # This points to the Python package 'staging_pipeline.staging_pipeline'
+      module_name: "staging_pipeline.staging_pipeline"
+      
+      # A different name for the UI
+      location_name: "staging"
+
